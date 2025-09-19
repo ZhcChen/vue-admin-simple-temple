@@ -1,0 +1,109 @@
+/* CSS 变量定义 - 支持主题切换 */
+:root {
+  /* 主要颜色 */
+  --color-primary: #3b82f6;
+  --color-primary-hover: #2563eb;
+  --color-primary-light: #eff6ff;
+
+  /* 文本颜色 */
+  --color-text-primary: #1f2937;
+  --color-text-secondary: #374151;
+  --color-text-tertiary: #6b7280;
+  --color-text-quaternary: #9ca3af;
+  --color-text-white: #ffffff;
+
+  /* 背景颜色 - 默认全白色系统 */
+  --color-app-bg: #ffffff;        /* 应用主背景 */
+  --color-bg-primary: #ffffff;     /* 主背景色 */
+  --color-bg-secondary: #ffffff;   /* 次要背景色 */
+  --color-bg-tertiary: #f9fafb;   /* 三级背景色（保留轻微区分） */
+  --color-bg-quaternary: #f3f4f6; /* 四级背景色（保留轻微区分） */
+
+  /* 边框颜色 */
+  --color-border-primary: #e5e7eb;
+  --color-border-secondary: #d1d5db;
+
+  /* 状态颜色 */
+  --color-success: #10b981;
+  --color-success-bg: #dcfce7;
+  --color-success-text: #166534;
+
+  --color-danger: #ef4444;
+  --color-danger-bg: #fee2e2;
+  --color-danger-text: #991b1b;
+
+  --color-warning: #f59e0b;
+  --color-warning-bg: #fef3c7;
+  --color-warning-text: #92400e;
+
+  --color-info: #3b82f6;
+  --color-info-bg: #dbeafe;
+  --color-info-text: #1e40af;
+
+  /* 阴影 */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+
+  /* 圆角 */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-full: 50%;
+
+  /* 间距 */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 24px;
+  --space-2xl: 32px;
+
+  /* 布局尺寸 */
+  --header-height: 60px;
+  --sidebar-min-width: 180px;
+}
+
+/* 暗色主题 */
+[data-theme="dark"] {
+  /* 主要颜色 */
+  --color-primary: #60a5fa;
+  --color-primary-hover: #3b82f6;
+  --color-primary-light: #1e3a8a;
+
+  /* 文本颜色 */
+  --color-text-primary: #f9fafb;
+  --color-text-secondary: #e5e7eb;
+  --color-text-tertiary: #d1d5db;
+  --color-text-quaternary: #9ca3af;
+  --color-text-white: #ffffff;
+
+  /* 背景颜色 */
+  --color-app-bg: #1f2937;
+  --color-bg-primary: #1f2937;
+  --color-bg-secondary: #111827;
+  --color-bg-tertiary: #374151;
+  --color-bg-quaternary: #4b5563;
+
+  /* 边框颜色 */
+  --color-border-primary: #374151;
+  --color-border-secondary: #4b5563;
+
+  /* 状态颜色 */
+  --color-success: #34d399;
+  --color-success-bg: #064e3b;
+  --color-success-text: #6ee7b7;
+
+  --color-danger: #f87171;
+  --color-danger-bg: #7f1d1d;
+  --color-danger-text: #fca5a5;
+
+  --color-warning: #fbbf24;
+  --color-warning-bg: #78350f;
+  --color-warning-text: #fcd34d;
+
+  --color-info: #60a5fa;
+  --color-info-bg: #1e3a8a;
+  --color-info-text: #93c5fd;
+}
