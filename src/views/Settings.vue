@@ -4,13 +4,14 @@
       <h1>系统设置</h1>
       <p>配置系统基础参数和选项</p>
     </div>
-    <div class="settings-content">
+    <Card>
       <p>系统设置页面正在开发中...</p>
-    </div>
+    </Card>
   </div>
 </template>
 
 <script setup lang="ts">
+import Card from '../components/Card.vue'
 // Settings logic will go here
 </script>
 
@@ -31,10 +32,4 @@
   margin: 0 0 var(--space-2xl) 0;
 }
 
-.settings-content {
-  background: var(--color-bg-primary);
-  border-radius: var(--radius-lg);
-  padding: var(--space-xl);
-  box-shadow: var(--shadow-md);
-}
 </style>

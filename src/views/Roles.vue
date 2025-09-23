@@ -4,13 +4,14 @@
       <h1>角色权限</h1>
       <p>管理系统角色和权限配置</p>
     </div>
-    <div class="roles-content">
+    <Card>
       <p>角色权限页面正在开发中...</p>
-    </div>
+    </Card>
   </div>
 </template>
 
 <script setup lang="ts">
+import Card from '../components/Card.vue'
 // Roles logic will go here
 </script>
 
@@ -31,10 +32,4 @@
   margin: 0 0 var(--space-2xl) 0;
 }
 
-.roles-content {
-  background: var(--color-bg-primary);
-  border-radius: var(--radius-lg);
-  padding: var(--space-xl);
-  box-shadow: var(--shadow-md);
-}
 </style>

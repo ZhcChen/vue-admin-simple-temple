@@ -5,7 +5,7 @@
       <p>欢迎回到管理后台</p>
     </div>
 
-    <div class="dashboard-content">
+    <Card>
       <div class="stats-grid">
         <div class="stat-card">
           <div class="stat-icon">
@@ -45,11 +45,12 @@
           </div>
         </div>
       </div>
-    </div>
+    </Card>
   </div>
 </template>
 
 <script setup lang="ts">
+import Card from '../components/Card.vue'
 // Dashboard logic will go here
 </script>
 
@@ -75,10 +76,7 @@
 }
 
 .dashboard-content {
-  background: var(--color-bg-primary);
-  border-radius: var(--radius-lg);
-  padding: var(--space-xl);
-  box-shadow: var(--shadow-md);
+  margin-top: var(--space-xl);
 }
 
 .stats-grid {

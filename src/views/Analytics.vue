@@ -4,13 +4,14 @@
       <h1>数据分析</h1>
       <p>查看系统数据统计和分析报告</p>
     </div>
-    <div class="analytics-content">
+    <Card>
       <p>数据分析页面正在开发中...</p>
-    </div>
+    </Card>
   </div>
 </template>
 
 <script setup lang="ts">
+import Card from '../components/Card.vue'
 // Analytics logic will go here
 </script>
 
@@ -31,10 +32,4 @@
   margin: 0 0 var(--space-2xl) 0;
 }
 
-.analytics-content {
-  background: var(--color-bg-primary);
-  border-radius: var(--radius-lg);
-  padding: var(--space-xl);
-  box-shadow: var(--shadow-md);
-}
 </style>

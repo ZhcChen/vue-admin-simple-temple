@@ -5,10 +5,13 @@
       <p>管理系统用户和权限</p>
     </div>
 
-    <div class="users-content">
-      <div class="toolbar">
-        <button class="btn-primary">添加用户</button>
-      </div>
+    <Card>
+      <template #header>
+        <div class="card-header">
+          <h2>用户列表</h2>
+          <button class="btn-primary">添加用户</button>
+        </div>
+      </template>
 
       <div class="users-table">
         <table>
@@ -39,12 +42,13 @@
           </tbody>
         </table>
       </div>
-    </div>
+    </Card>
   </div>
 </template>
 
 <script setup lang="ts">
 import { ref } from 'vue'
+import Card from '../components/Card.vue'
 
 interface User {
   id: number
@@ -82,15 +86,18 @@ const users = ref<User[]>([
   margin: 0;
 }
 
-.users-content {
-  background: var(--color-bg-primary);
-  border-radius: var(--radius-lg);
-  padding: var(--space-xl);
-  box-shadow: var(--shadow-md);
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
-.toolbar {
-  margin-bottom: var(--space-xl);
+.card-header h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin: 0;
 }
 
 .btn-primary {
